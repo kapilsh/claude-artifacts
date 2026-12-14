@@ -28,7 +28,7 @@ const ARTIFACTS = [
     slug: 'cuda-graphs',
     title: 'PyTorch CUDA Graphs',
     kind: 'Reference · PyTorch',
-    description: 'How PyTorch captures and replays CUDA graphs: the capture lifecycle, private memory pools, graph-safe RNG, make_graphed_callables, conditional nodes, and Inductor CUDA graph trees. Written from source in Simplified Technical English.',
+    description: 'How PyTorch captures and replays CUDA graphs: the capture lifecycle, private memory pools, graph-safe RNG, make_graphed_callables, conditional nodes, and Inductor CUDA graph trees. Written from source.',
     tags: ['PyTorch', 'CUDA', 'CUDA Graphs', 'Inductor'],
   },
   {
