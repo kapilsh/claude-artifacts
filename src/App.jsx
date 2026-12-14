@@ -38,6 +38,13 @@ const ARTIFACTS = [
     description: 'CUDA graphs at the runtime level, from the CUDA 13.5 Programming Guide: object model, stream capture rules and modes, invalidation, update, conditional and memory nodes, device launch — plus gotchas collected from public debugging reports.',
     tags: ['CUDA', 'CUDA Graphs', 'Runtime API', 'Debugging'],
   },
+  {
+    slug: 'rdma-ibgda-deep-dive',
+    title: 'RDMA and IBGDA Deep Dive',
+    kind: 'Reference · GPU Networking',
+    description: 'GPU-to-GPU transfers between servers, from the PCIe bus to the GPU kernel: NIC hardware, WQE and doorbell bytes, ordering on GPU memory, performance models, GPU-initiated posting, CPU proxies, and AI patterns — plus a one-GPU software NIC lab, a glossary, and 50 puzzles.',
+    tags: ['RDMA', 'IBGDA', 'GPUDirect', 'NCCL', 'Networking'],
+  },
 ]
 
 function store(k, v) {

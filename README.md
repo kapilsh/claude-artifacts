@@ -12,6 +12,7 @@ Deployed to [kapilsharma.dev/claude-artifacts](https://www.kapilsharma.dev/claud
 | [PyTorch Allocator Map](public/pytorch-allocator-map/index.html) | Reference | Block states, pool kinds, segment lifecycle, and caching allocator internals |
 | [PyTorch CUDA Graphs](public/cuda-graphs/index.html) | Reference | Capture lifecycle, private memory pools, graph-safe RNG, conditional nodes, and Inductor CUDA graph trees |
 | [CUDA Graphs Deep Dive](public/cuda-graphs-deep-dive/index.html) | Reference | CUDA 13.5 runtime model: stream capture rules, update, conditional and memory nodes, device launch, field gotchas |
+| [RDMA and IBGDA Deep Dive](public/rdma-ibgda-deep-dive/index.html) | Reference | RDMA from PCIe to the GPU kernel: NIC hardware, WQE and doorbell bytes, GPU memory ordering, IBGDA and CPU proxies, one-GPU lab, glossary, 50 puzzles |
 
 ## Development
 
