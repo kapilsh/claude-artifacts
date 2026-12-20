@@ -53,6 +53,14 @@ const ARTIFACTS = [
       'How NCCL runs all eight collectives, from AllReduce to AlltoAll: Ring, Tree, NVLS, NVLSTree, CollNet, PAT, symmetric kernels, copy engines, and the point-to-point engine. For each algorithm, it shows how NVLink, NVSwitch multicast, and the network (RDMA or TCP) share the work, and which link sets the time. It also follows one message from start to finish, and compares the model with published measurements. Looping animations show each data flow, and a model explorer shows which kernel the cost model selects for each message size.',
     tags: ['NCCL', 'Collectives', 'NVLink', 'RDMA', 'Performance Model'],
   },
+  {
+    slug: 'gpu-network-engines-deep-dive',
+    title: 'GPU Network Engines Deep Dive',
+    kind: 'Reference · GPU Networking',
+    description:
+      'Who operates the NIC for a GPU collective: the NCCL CPU proxy, IBGDA in NCCL (GIN), copy engines, MSCCL++ port channels and plans, UCCL-Tran, and UCCL-EP. Then how these engines join NVLink and the network in one hierarchical collective, with four real implementations side by side. Looping animations, a message rate chart, a tier calculator, and 16 puzzles.',
+    tags: ['NCCL', 'IBGDA', 'MSCCL++', 'UCCL', 'Hierarchical Collectives'],
+  },
 ]
 
 function store(k, v) {
