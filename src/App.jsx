@@ -45,6 +45,14 @@ const ARTIFACTS = [
     description: 'GPU-to-GPU transfers between servers, from the PCIe bus to the GPU kernel: NIC hardware, WQE and doorbell bytes, ordering on GPU memory, performance models, GPU-initiated posting, CPU proxies, and AI patterns — plus a one-GPU software NIC lab, a glossary, and 50 puzzles.',
     tags: ['RDMA', 'IBGDA', 'GPUDirect', 'NCCL', 'Networking'],
   },
+  {
+    slug: 'nccl-algorithms-deep-dive',
+    title: 'NCCL Algorithms Deep Dive',
+    kind: 'Reference · GPU Networking',
+    description:
+      'How NCCL runs all eight collectives, from AllReduce to AlltoAll: Ring, Tree, NVLS, NVLSTree, CollNet, PAT, symmetric kernels, copy engines, and the point-to-point engine. For each algorithm, it shows how NVLink, NVSwitch multicast, and the network (RDMA or TCP) share the work, and which link sets the time. It also follows one message from start to finish, and compares the model with published measurements. Looping animations show each data flow, and a model explorer shows which kernel the cost model selects for each message size.',
+    tags: ['NCCL', 'Collectives', 'NVLink', 'RDMA', 'Performance Model'],
+  },
 ]
 
 function store(k, v) {

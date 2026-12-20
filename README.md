@@ -13,6 +13,7 @@ Deployed to [kapilsharma.dev/claude-artifacts](https://www.kapilsharma.dev/claud
 | [PyTorch CUDA Graphs](public/cuda-graphs/index.html) | Reference | Capture lifecycle, private memory pools, graph-safe RNG, conditional nodes, and Inductor CUDA graph trees |
 | [CUDA Graphs Deep Dive](public/cuda-graphs-deep-dive/index.html) | Reference | CUDA 13.5 runtime model: stream capture rules, update, conditional and memory nodes, device launch, field gotchas |
 | [RDMA and IBGDA Deep Dive](public/rdma-ibgda-deep-dive/index.html) | Reference | RDMA from PCIe to the GPU kernel: NIC hardware, WQE and doorbell bytes, GPU memory ordering, IBGDA and CPU proxies, one-GPU lab, glossary, 50 puzzles |
+| [NCCL Algorithms Deep Dive](public/nccl-algorithms-deep-dive/index.html) | Reference | All eight NCCL collectives, from AllReduce to AlltoAll: each algorithm with a looping data-flow animation, and the cost model that selects the kernel for each message size. For each algorithm, how it uses NVLink, NVSwitch multicast, and the network (RDMA or TCP). Also a comparison with published measurements. |
 
 ## Development
 
