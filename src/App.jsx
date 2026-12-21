@@ -61,6 +61,14 @@ const ARTIFACTS = [
       'Who operates the NIC for a GPU collective: the NCCL CPU proxy, IBGDA in NCCL (GIN), copy engines, MSCCL++ port channels and plans, UCCL-Tran, and UCCL-EP. Then how these engines join NVLink and the network in one hierarchical collective, with four real implementations side by side. Looping animations, a message rate chart, a tier calculator, and 16 puzzles.',
     tags: ['NCCL', 'IBGDA', 'MSCCL++', 'UCCL', 'Hierarchical Collectives'],
   },
+  {
+    slug: 'nccl-numerics-deep-dive',
+    title: 'NCCL Numerics Deep Dive',
+    kind: 'Reference · GPU Networking',
+    description:
+      'Which bits NCCL guarantees, and which it does not. For Ring, Tree, NVLS, CollNet, and symmetric kernels, it shows the order of the additions and where each value is rounded. It explains the environment variables that are important, the traps with averages, BF16, and Hopper drivers, and how to find a difference. With measured data, an explorer that calculates the exact bits, and 12 puzzles.',
+    tags: ['NCCL', 'Determinism', 'Floating Point', 'BF16', 'Environment Variables'],
+  },
 ]
 
 function store(k, v) {

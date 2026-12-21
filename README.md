@@ -15,6 +15,7 @@ Deployed to [kapilsharma.dev/claude-artifacts](https://www.kapilsharma.dev/claud
 | [RDMA and IBGDA Deep Dive](public/rdma-ibgda-deep-dive/index.html) | Reference | RDMA from PCIe to the GPU kernel: NIC hardware, WQE and doorbell bytes, GPU memory ordering, IBGDA and CPU proxies, one-GPU lab, glossary, 50 puzzles |
 | [NCCL Algorithms Deep Dive](public/nccl-algorithms-deep-dive/index.html) | Reference | All eight NCCL collectives, from AllReduce to AlltoAll: each algorithm with a looping data-flow animation, and the cost model that selects the kernel for each message size. For each algorithm, how it uses NVLink, NVSwitch multicast, and the network (RDMA or TCP). Also a comparison with published measurements. |
 | [GPU Network Engines Deep Dive](public/gpu-network-engines-deep-dive/index.html) | Reference | Who operates the NIC for a GPU collective: the NCCL CPU proxy, IBGDA in NCCL (GIN), MSCCL++, and UCCL. How these engines join NVLink and the network in one hierarchical collective. With looping animations, a rate chart, a calculator, and 16 puzzles. |
+| [NCCL Numerics Deep Dive](public/nccl-numerics-deep-dive/index.html) | Reference | Which bits NCCL guarantees, where each algorithm adds and rounds, and which environment variables change the result. With measured data, an order explorer, a procedure to find a difference, and 12 puzzles. |
 
 ## Development
 
