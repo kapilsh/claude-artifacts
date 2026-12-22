@@ -897,7 +897,6 @@ function place(tip,box,e){var b=box.getBoundingClientRect(),w=tip.offsetWidth,x=
 ['In-place, or offset of 3 elements',0,'Two tests. Ring does not use the address.'],
 ['Simple to LL128',0,'One pass is sufficient for both.'],
 ['Buffer 4 MiB to 1 MiB',0,'Each channel still needs one pass.'],
-['Shared memory, not direct GPU access',0,'NCCL_P2P_DISABLE=1 changes the path, not the order.'],
 ['Three 32 KiB calls first, in one group',4.57,'The small calls move the start of the large call.'],
 ['Count 1,048,576 to 1,000,000',16.3,'Only the first 1,000,000 elements are compared.'],
 ['Two ranks exchange their data',19.21,'The same as an exchange of two GPUs.'],

@@ -768,6 +768,7 @@ S = 4.6 / (1/141,000 − 1/360,000) = 1.07 × 10⁶ bytes ≈ 1.0 MiB</pre></div
 <h3>Registered buffers</h3>
 <div class="prose"><p>With registered buffers, Simple can write directly to the buffer of the receiver on NVLink. This removes one copy. Between nodes, the NIC can read the user buffer directly, but only if PXN is not in use. The next section shows PXN.</p></div>
 <div class="note info"><span class="tag">Note</span><div>An AlltoAllV has a different size for each pair of ranks. NCCL has no function for it. Make it from <code>ncclSend</code> and <code>ncclRecv</code> calls in one group. The engine is the same.</div></div>
+<div class="prose"><p>The <a href="../nccl-p2p-deep-dive/">NCCL Point-to-Point Deep Dive</a> explains this engine in detail: matching, deadlocks, the protocol rules, and connection memory.</p></div>
 </section>
 <section id="alltoall">
 <div class="eyebrow"><b>15</b> · Collective 6</div>

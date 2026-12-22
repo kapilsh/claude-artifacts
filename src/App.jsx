@@ -69,6 +69,14 @@ const ARTIFACTS = [
       'Which bits NCCL guarantees, and which it does not. For Ring, Tree, NVLS, CollNet, and symmetric kernels, it shows the order of the additions and where each value is rounded. It explains the environment variables that are important, the traps with averages, BF16, and Hopper drivers, and how to find a difference. With measured data, an explorer that calculates the exact bits, and 12 puzzles.',
     tags: ['NCCL', 'Determinism', 'Floating Point', 'BF16', 'Environment Variables'],
   },
+  {
+    slug: 'nccl-p2p-deep-dive',
+    title: 'NCCL Point-to-Point Deep Dive',
+    kind: 'Reference · GPU Networking',
+    description:
+      'How NCCL matches, plans, and moves ncclSend and ncclRecv. It shows the round schedule, the channels, and the protocol for each size, and the P2P, SHM, and network paths. It explains the traps: deadlocks, count mismatches, and connection memory. Also one-sided put and signal, pipeline and expert parallel, and PyTorch. With measured data, a plan explorer, and 16 puzzles.',
+    tags: ['NCCL', 'Send/Recv', 'Point-to-Point', 'Deadlocks', 'MoE'],
+  },
 ]
 
 function store(k, v) {
